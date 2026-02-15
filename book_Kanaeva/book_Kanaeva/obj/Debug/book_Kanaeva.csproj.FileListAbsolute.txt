@@ -1,0 +1,10 @@
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\bin\Debug\book_Kanaeva.exe.config
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\bin\Debug\book_Kanaeva.exe
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\bin\Debug\book_Kanaeva.pdb
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\obj\Debug\book_Kanaeva.csproj.AssemblyReference.cache
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\obj\Debug\book_Kanaeva.Form1.resources
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\obj\Debug\book_Kanaeva.Properties.Resources.resources
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\obj\Debug\book_Kanaeva.csproj.GenerateResource.cache
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\obj\Debug\book_Kanaeva.csproj.CoreCompileInputs.cache
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\obj\Debug\book_Kanaeva.exe
+C:\Users\home\OneDrive\Desktop\DIVA\book_Kanaeva\book_Kanaeva\obj\Debug\book_Kanaeva.pdb
